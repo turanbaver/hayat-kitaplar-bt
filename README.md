@@ -59,3 +59,19 @@ zikir/catalog.json        ← indirilebilir zikir derlemeleri (Zikir → Zikir i
 Üretici: `tools/zikir/build-gazali.py` (Arapça metin kaynak dosyadan aynen;
 elle dini metin yazılmaz). Uygulama telefona indirilen zikri sıradan bir zikir
 olarak ekler; kod `dl:<derleme>:<id>`.
+
+## Mushaf görüntüsü (Bilgisayar Hatlı)
+
+```
+mushaf-hatli/manifest.json   ← sayfa listesi: boyut + SHA-256
+mushaf-hatli/000.webp        ← Fâtiha (numarasız açılış sayfası)
+mushaf-hatli/001..604.webp   ← basılı sayfa numarasıyla (1300×1882, renkli WebP)
+```
+
+Kaynak: `books/kuran-i-kerim-hatli/kuran-i-kerim-hatli.pdf` (Diyanet, 2018). Basılı
+sayfa p = PDF sayfası p+2. Uygulama Kur'an okuyucusunda "Mushaf" görünümü için
+isteğe bağlı indirir (metin mushafıyla aynı sayfa numaraları). Üretici:
+`tools/library/mushaf-gorsel/build.sh` (uygulama deposunda).
+
+> © Diyanet İşleri Başkanlığı — **yalnız kişisel kullanım**. Uygulama herkese
+> yayımlanmadan önce Diyanet'ten izin alınmalıdır.
